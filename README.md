@@ -40,8 +40,8 @@ Satu sesi latihan bisa dijalankan dari pilih topik sampai lihat skor, di laptop 
 ## Tahapan
 
 - [x] 1. Scope
-- [ ] 2. Setup GitHub
-- [ ] 3. Flowchart
+- [x] 2. Setup GitHub
+- [x] 3. Flowchart
 - [ ] 4. Wireframe + struktur data
 - [ ] 5. Bikin v1
 - [ ] 6. Tes + deploy
