@@ -1,12 +1,27 @@
 # Progress Harian
 
+## Day 3 (29 Desember 2026)
+
+**Target**
+
+- [x] Tulis alur jawaban salah di flowchart
+- [x] PR flowchart, tutup issue #2
+
+**Kata hari ini**
+
+- [ ] der Kollege: rekan kerja (laki-laki)
+- [ ] die Firma: perusahaan
+- [ ] das Büro: kantor
+
+**Catatan:**
+
 ## Day 2 (28 Desember 2026)
 
 **Target**
 
-- [ ] Commit catatan progress ini dan bikin PR pertama
-- [ ] Bikin issue buat tiap tahap
-- [ ] Mulai flowchart
+- [x] Commit catatan progress ini dan bikin PR pertama
+- [x] Bikin issue buat tahap 3 sampai 6
+- [ ] Mulai flowchart (lanjut Day 3)
 
 **Kata hari ini**
 
